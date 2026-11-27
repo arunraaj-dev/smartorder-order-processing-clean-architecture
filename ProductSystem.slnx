@@ -1,0 +1,34 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Services/" />
+  <Folder Name="/src/Services/Customer/">
+    <Project Path="src/Services/Customer/CustomerService.Api/CustomerService.Api.csproj" />
+    <Project Path="src/Services/Customer/CustomerService.Application/CustomerService.Application.csproj" />
+    <Project Path="src/Services/Customer/CustomerService.Domain/CustomerService.Domain.csproj" />
+    <Project Path="src/Services/Customer/CustomerService.Infrastructure/CustomerService.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Order/">
+    <Project Path="src/Services/Order/OrderService.Api/OrderService.Api.csproj" />
+    <Project Path="src/Services/Order/OrderService.Application/OrderService.Application.csproj" />
+    <Project Path="src/Services/Order/OrderService.Domain/OrderService.Domain.csproj" />
+    <Project Path="src/Services/Order/OrderService.Infrastructure/OrderService.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Payment/">
+    <Project Path="src/Services/Payment/PaymentService.Api/PaymentService.Api.csproj" />
+    <Project Path="src/Services/Payment/PaymentService.Application/PaymentService.Application.csproj" />
+    <Project Path="src/Services/Payment/PaymentService.Domain/PaymentService.Domain.csproj" />
+    <Project Path="src/Services/Payment/PaymentService.Infrastructure/PaymentService.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Product/">
+    <Project Path="src/Services/Product/ProductCrudApi/ProductCrudApi.csproj" />
+    <Project Path="src/Services/Product/ProductSystem.Application/ProductSystem.Application.csproj" />
+    <Project Path="src/Services/Product/ProductSystem.Domain/ProductSystem.Domain.csproj" />
+    <Project Path="src/Services/Product/ProductSystem.Infrastructure/ProductSystem.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Notification/">
+    <Project Path="src/Services/Notification/NotificationService.Api/NotificationService.Api.csproj" />
+    <Project Path="src/Services/Notification/NotificationService.Application/NotificationService.Application.csproj" />
+    <Project Path="src/Services/Notification/NotificationService.Domain/NotificationService.Domain.csproj" />
+    <Project Path="src/Services/Notification/NotificationService.Infrastructure/NotificationService.Infrastructure.csproj" />
+  </Folder>
+</Solution>

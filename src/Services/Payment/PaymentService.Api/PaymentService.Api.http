@@ -1,0 +1,22 @@
+@PaymentService.Api_HostAddress = http://localhost:5047
+@OrderId = 33333333-3333-3333-3333-333333333333
+@PaymentId = 55555555-5555-5555-5555-555555555555
+
+### Process a simulated payment (outcome configured by the service)
+POST {{PaymentService.Api_HostAddress}}/api/payments
+Content-Type: application/json
+
+{
+  "orderId": "{{OrderId}}",
+  "amount": 25.50,
+  "paymentMethod": "UPI",
+  "idempotencyKey": "payment-for-demo-order"
+}
+
+### Read payment by ID
+GET {{PaymentService.Api_HostAddress}}/api/payments/{{PaymentId}}
+Accept: application/json
+
+### Read latest payment for an order
+GET {{PaymentService.Api_HostAddress}}/api/payments/order/{{OrderId}}
+Accept: application/json

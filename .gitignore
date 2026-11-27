@@ -1,0 +1,28 @@
+# .NET build output
+[Bb]in/
+[Oo]bj/
+[Aa]rtifacts/
+
+# IDE and user-specific files
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Local configuration and secrets
+**/appsettings.Development.json
+.env
+.env.*
+!.env.example
+
+# Test output and logs
+TestResults/
+*.trx
+*.log
+
+# Local resume and attachment files
+/New folder/
+
+# OS files
+Thumbs.db
+.DS_Store

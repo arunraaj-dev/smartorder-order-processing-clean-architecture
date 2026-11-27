@@ -1,0 +1,26 @@
+@NotificationService.Api_HostAddress = http://localhost:5049
+@CustomerId = 11111111-1111-1111-1111-111111111111
+@OrderId = 33333333-3333-3333-3333-333333333333
+@NotificationId = 66666666-6666-6666-6666-666666666666
+
+### Record a simulated confirmation notification (no email is sent)
+POST {{NotificationService.Api_HostAddress}}/api/notifications
+Content-Type: application/json
+
+{
+  "customerId": "{{CustomerId}}",
+  "orderId": "{{OrderId}}",
+  "notificationType": "Email",
+  "recipient": "customer@example.test",
+  "subject": "Order confirmed",
+  "message": "Your order has been confirmed.",
+  "idempotencyKey": "notification-for-demo-order"
+}
+
+### Read notification by ID
+GET {{NotificationService.Api_HostAddress}}/api/notifications/{{NotificationId}}
+Accept: application/json
+
+### List notifications for an order
+GET {{NotificationService.Api_HostAddress}}/api/notifications/order/{{OrderId}}?page=1&pageSize=25
+Accept: application/json

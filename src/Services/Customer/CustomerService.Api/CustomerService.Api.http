@@ -1,0 +1,38 @@
+@baseUrl = http://localhost:5015
+@customerId = 00000000-0000-0000-0000-000000000000
+
+### Create a customer
+POST {{baseUrl}}/api/customers
+Content-Type: application/json
+
+{
+  "firstName": "Ada",
+  "lastName": "Lovelace",
+  "email": "ada@example.test",
+  "phoneNumber": "+1-555-0100"
+}
+
+### Search customers
+GET {{baseUrl}}/api/customers?search=ada&page=1&pageSize=25
+Accept: application/json
+
+### Get a customer by ID
+GET {{baseUrl}}/api/customers/{{customerId}}
+Accept: application/json
+
+### Update a customer
+PUT {{baseUrl}}/api/customers/{{customerId}}
+Content-Type: application/json
+
+{
+  "firstName": "Ada",
+  "lastName": "Byron",
+  "email": "ada@example.test",
+  "phoneNumber": "+1-555-0101"
+}
+
+### Deactivate a customer
+PUT {{baseUrl}}/api/customers/{{customerId}}/deactivate
+
+### Reactivate a customer
+PUT {{baseUrl}}/api/customers/{{customerId}}/activate

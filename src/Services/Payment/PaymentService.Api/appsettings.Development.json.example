@@ -1,0 +1,8 @@
+{
+  "ConnectionStrings": {
+    "DefaultConnection": "Host=localhost;Port=5432;Database=PaymentSystem;Username=postgres;Password=CHANGE_ME"
+  },
+  "PaymentSimulation": {
+    "Outcome": "Successful"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "ConnectionStrings": {
+    "DefaultConnection": "Host=localhost;Port=5432;Database=OrderSystem;Username=postgres;Password=CHANGE_ME"
+  },
+  "Services": {
+    "Customer": {
+      "BaseUrl": "http://localhost:5015/"
+    },
+    "Product": {
+      "BaseUrl": "http://localhost:5023/"
+    },
+    "Payment": {
+      "BaseUrl": "http://localhost:5047/"
+    },
+    "Notification": {
+      "BaseUrl": "http://localhost:5049/"
+    }
+  },
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  }
+}

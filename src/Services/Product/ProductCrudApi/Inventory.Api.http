@@ -1,0 +1,31 @@
+@ProductService.Api_HostAddress = http://localhost:5023
+@ProductId = 22222222-2222-2222-2222-222222222222
+@OrderId = 33333333-3333-3333-3333-333333333333
+@ReservationId = 44444444-4444-4444-4444-444444444444
+
+### Check a product's available and reserved quantities
+GET {{ProductService.Api_HostAddress}}/api/products/{{ProductId}}/availability
+Accept: application/json
+
+### Reserve product inventory for an order
+POST {{ProductService.Api_HostAddress}}/api/inventory/reservations
+Content-Type: application/json
+
+{
+  "orderId": "{{OrderId}}",
+  "productId": "{{ProductId}}",
+  "quantity": 1,
+  "reservationId": "{{ReservationId}}"
+}
+
+### Read reservation state
+GET {{ProductService.Api_HostAddress}}/api/inventory/reservations/{{ReservationId}}
+Accept: application/json
+
+### Release reservation if payment fails
+POST {{ProductService.Api_HostAddress}}/api/inventory/reservations/{{ReservationId}}/release
+Accept: application/json
+
+### Commit reservation after payment succeeds
+POST {{ProductService.Api_HostAddress}}/api/inventory/reservations/{{ReservationId}}/commit
+Accept: application/json
