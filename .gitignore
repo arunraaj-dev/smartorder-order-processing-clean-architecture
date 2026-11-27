@@ -20,9 +20,6 @@ TestResults/
 *.trx
 *.log
 
-# Local resume and attachment files
-/New folder/
-
 # OS files
 Thumbs.db
 .DS_Store
